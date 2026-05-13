@@ -1,0 +1,16 @@
+{
+  "4d4fa945-048b-49c8-b11b-ad9aa711a6a3": {
+    "id": "4d4fa945-048b-49c8-b11b-ad9aa711a6a3",
+    "formId": "7c92f011-dcd2-478d-bdfe-7ef61f8ee1fd",
+    "formTitle": "每日估销跟进",
+    "webhookUrl": "https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=2013fa27-76db-4be7-aa49-12b531f3905d",
+    "cronExpr": "0 9 * * *",
+    "message": "",
+    "deadline": "今日22点前",
+    "baseUrl": "http://10.0.70.59:4000",
+    "enabled": false,
+    "createdAt": "2026-04-17T09:35:18.418Z",
+    "lastPushedAt": null,
+    "lastStatus": null
+  }
+}

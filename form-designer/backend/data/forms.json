@@ -1,0 +1,660 @@
+{
+  "7c92f011-dcd2-478d-bdfe-7ef61f8ee1fd": {
+    "id": "7c92f011-dcd2-478d-bdfe-7ef61f8ee1fd",
+    "title": "每日估销跟进",
+    "desc": "",
+    "config": {
+      "submitText": "提交",
+      "successMsg": "提交成功，感谢您的填写！",
+      "deadline": null,
+      "limitOnce": false,
+      "requireLogin": false,
+      "dataMapping": [
+        {
+          "keyFields": [
+            "field_1776398007850_mwqn4",
+            "field_1776398075198_dy54y",
+            "field_1776398210377_aczvi",
+            "field_1776402677954_fphoe"
+          ],
+          "targetFieldId": "field_1776403097731_qzm1x",
+          "mappings": [
+            {
+              "key": "张三-医院1-1",
+              "value": 100
+            },
+            {
+              "key": "张三-医院1-2",
+              "value": 200
+            },
+            {
+              "key": "张三-医院1-3",
+              "value": 300
+            },
+            {
+              "key": "李四-医院2-1",
+              "value": 400
+            },
+            {
+              "key": "李四-医院2-2",
+              "value": 500
+            },
+            {
+              "key": "李四-医院2-3",
+              "value": 600
+            },
+            {
+              "key": "王五-医院3-1",
+              "value": 700
+            },
+            {
+              "key": "王五-医院3-2",
+              "value": 800
+            },
+            {
+              "key": "王五-医院3-3",
+              "value": 900
+            }
+          ]
+        },
+        {
+          "keyFields": [
+            "field_1776398007850_mwqn4",
+            "field_1776398075198_dy54y",
+            "field_1776398210377_aczvi",
+            "field_1776402677954_fphoe"
+          ],
+          "targetFieldId": "field_1776495514930_o24il",
+          "mappings": [
+            {
+              "key": "张三-医院1-1",
+              "value": 1000
+            },
+            {
+              "key": "张三-医院1-2",
+              "value": 2000
+            },
+            {
+              "key": "张三-医院1-3",
+              "value": 3000
+            },
+            {
+              "key": "李四-医院2-1",
+              "value": 4000
+            },
+            {
+              "key": "李四-医院2-2",
+              "value": 5000
+            },
+            {
+              "key": "李四-医院2-3",
+              "value": 6000
+            },
+            {
+              "key": "王五-医院3-1",
+              "value": 7000
+            },
+            {
+              "key": "王五-医院3-2",
+              "value": 8000
+            },
+            {
+              "key": "王五-医院3-3",
+              "value": 9000
+            }
+          ]
+        },
+        {
+          "keyFields": [
+            "field_1776398007850_mwqn4",
+            "field_1776398075198_dy54y",
+            "field_1776398210377_aczvi",
+            "field_1776402677954_fphoe"
+          ],
+          "targetFieldId": "field_1776496813707_twgcv",
+          "mappings": [
+            {
+              "key": "张三-医院1-1",
+              "value": 10
+            },
+            {
+              "key": "张三-医院1-2",
+              "value": 20
+            },
+            {
+              "key": "张三-医院1-3",
+              "value": 30
+            },
+            {
+              "key": "李四-医院2-1",
+              "value": 40
+            },
+            {
+              "key": "李四-医院2-2",
+              "value": 50
+            },
+            {
+              "key": "李四-医院2-3",
+              "value": 60
+            },
+            {
+              "key": "王五-医院3-1",
+              "value": 70
+            },
+            {
+              "key": "王五-医院3-2",
+              "value": 80
+            },
+            {
+              "key": "王五-医院3-3",
+              "value": 90
+            }
+          ]
+        }
+      ]
+    },
+    "fields": [
+      {
+        "id": "field_1776402755801_ykg9t",
+        "type": "date",
+        "label": "日期",
+        "placeholder": "",
+        "required": true,
+        "visible": true,
+        "linkageRules": [],
+        "formula": "",
+        "format": "YYYY-MM-DD"
+      },
+      {
+        "id": "field_1776398007850_mwqn4",
+        "type": "select",
+        "label": "姓名",
+        "placeholder": "请选择姓名",
+        "required": true,
+        "visible": true,
+        "linkageRules": [],
+        "formula": "",
+        "options": [
+          "张三",
+          "李四",
+          "王五"
+        ]
+      },
+      {
+        "id": "field_1776398075198_dy54y",
+        "type": "select",
+        "label": "医院",
+        "placeholder": "请选择医院",
+        "required": false,
+        "visible": false,
+        "linkageRules": [
+          {
+            "sourceFieldId": "field_1776398007850_mwqn4",
+            "operator": "eq",
+            "value": "张三",
+            "action": "show"
+          }
+        ],
+        "formula": "",
+        "options": [
+          "医院1-1",
+          "医院1-2",
+          "医院1-3"
+        ]
+      },
+      {
+        "id": "field_1776398210377_aczvi",
+        "type": "select",
+        "label": "医院",
+        "placeholder": "请选择医院",
+        "required": false,
+        "visible": false,
+        "linkageRules": [
+          {
+            "sourceFieldId": "field_1776398007850_mwqn4",
+            "operator": "eq",
+            "value": "李四",
+            "action": "show"
+          }
+        ],
+        "formula": "",
+        "options": [
+          "医院2-1",
+          "医院2-2",
+          "医院2-3"
+        ]
+      },
+      {
+        "id": "field_1776402677954_fphoe",
+        "type": "select",
+        "label": "医院",
+        "placeholder": "请选择医院",
+        "required": false,
+        "visible": false,
+        "linkageRules": [
+          {
+            "sourceFieldId": "field_1776398007850_mwqn4",
+            "operator": "eq",
+            "value": "王五",
+            "action": "show"
+          }
+        ],
+        "formula": "",
+        "options": [
+          "医院3-1",
+          "医院3-2",
+          "医院3-3"
+        ]
+      },
+      {
+        "id": "field_1776495514930_o24il",
+        "type": "number",
+        "label": "本月进货目标",
+        "placeholder": "请输入本月进货目标",
+        "required": true,
+        "visible": true,
+        "linkageRules": [],
+        "formula": "",
+        "min": null,
+        "max": null,
+        "readonly": true
+      },
+      {
+        "id": "field_1776403097731_qzm1x",
+        "type": "number",
+        "label": "上月库存",
+        "placeholder": "请输入上月库存",
+        "required": true,
+        "visible": true,
+        "linkageRules": [],
+        "formula": "",
+        "min": null,
+        "max": null,
+        "readonly": true
+      },
+      {
+        "id": "field_1776496813707_twgcv",
+        "type": "number",
+        "label": "上月平均每日估销",
+        "placeholder": "请输入上月平均每日估销",
+        "required": true,
+        "visible": true,
+        "linkageRules": [],
+        "formula": "",
+        "min": null,
+        "max": null,
+        "readonly": true
+      },
+      {
+        "id": "field_1776403138420_ykdud",
+        "type": "number",
+        "label": "当日库存",
+        "placeholder": "请输入当日库存",
+        "required": true,
+        "visible": true,
+        "linkageRules": [],
+        "formula": "",
+        "min": null,
+        "max": null
+      },
+      {
+        "id": "field_1776403148640_payag",
+        "type": "number",
+        "label": "至今累积进货",
+        "placeholder": "请输入当日进货",
+        "required": true,
+        "visible": true,
+        "linkageRules": [],
+        "formula": "",
+        "min": null,
+        "max": null
+      },
+      {
+        "id": "field_1776403162292_oal3s",
+        "type": "number",
+        "label": "至今估销",
+        "placeholder": "请输入至今估销",
+        "required": true,
+        "visible": true,
+        "linkageRules": [],
+        "formula": "{field_1776403097731_qzm1x}+{field_1776403148640_payag}-{field_1776403138420_ykdud}",
+        "min": null,
+        "max": null
+      },
+      {
+        "id": "field_1776404181248_x9wtq",
+        "type": "number",
+        "label": "本月平均每日估销",
+        "placeholder": "请输入均销",
+        "required": true,
+        "visible": true,
+        "linkageRules": [],
+        "formula": "{field_1776403162292_oal3s}/{field_1776403269929_lnqw5}",
+        "min": null,
+        "max": null
+      },
+      {
+        "id": "field_1776403269929_lnqw5",
+        "type": "number",
+        "label": "当月天数",
+        "placeholder": "",
+        "required": false,
+        "visible": false,
+        "linkageRules": [],
+        "formula": "DAY({field_1776402755801_ykg9t})",
+        "min": null,
+        "max": null
+      },
+      {
+        "id": "field_1776497305240_h5h5o",
+        "type": "formula",
+        "label": "GAP",
+        "placeholder": "GAP",
+        "required": false,
+        "visible": true,
+        "linkageRules": [],
+        "formula": "{field_1776495514930_o24il}-{field_1776403148640_payag}"
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-04-17T03:59:42.669Z",
+    "updatedAt": "2026-04-18T07:29:57.561Z",
+    "submissions": 15,
+    "submissionList": [
+      {
+        "id": "7fc887b3-8e12-4da1-a441-48b947cb3e40",
+        "data": {
+          "field_1776398007850_mwqn4": "王五",
+          "field_1776402755801_ykg9t": "2026-04-17",
+          "field_1776398075198_dy54y": "",
+          "field_1776398210377_aczvi": "",
+          "field_1776402677954_fphoe": "医院3-3",
+          "field_1776403097731_qzm1x": 100,
+          "field_1776403138420_ykdud": 20,
+          "field_1776403148640_payag": 50,
+          "field_1776403162292_oal3s": 130,
+          "field_1776404181248_x9wtq": 7.65,
+          "field_1776403269929_lnqw5": 17
+        },
+        "submittedAt": "2026-04-17T09:03:25.095Z"
+      },
+      {
+        "id": "d26568c6-777f-4e6e-aad3-9e3926231aab",
+        "data": {
+          "field_1776398007850_mwqn4": "张三",
+          "field_1776402755801_ykg9t": "2026-04-17",
+          "field_1776398075198_dy54y": "医院1-2",
+          "field_1776398210377_aczvi": "",
+          "field_1776402677954_fphoe": "",
+          "field_1776403097731_qzm1x": 100,
+          "field_1776403138420_ykdud": 22,
+          "field_1776403148640_payag": 1,
+          "field_1776403162292_oal3s": 79,
+          "field_1776404181248_x9wtq": 4.65,
+          "field_1776403269929_lnqw5": 17
+        },
+        "submittedAt": "2026-04-17T09:42:15.430Z"
+      },
+      {
+        "id": "a72c4f84-71fd-4155-9767-1acc2e905a02",
+        "data": {
+          "field_1776402755801_ykg9t": "2026-04-18",
+          "field_1776398007850_mwqn4": "李四",
+          "field_1776398075198_dy54y": "",
+          "field_1776398210377_aczvi": "医院2-2",
+          "field_1776402677954_fphoe": "",
+          "field_1776495514930_o24il": 5000,
+          "field_1776403097731_qzm1x": 500,
+          "field_1776496813707_twgcv": 50,
+          "field_1776403138420_ykdud": 22,
+          "field_1776403148640_payag": 3333,
+          "field_1776403162292_oal3s": 3811,
+          "field_1776404181248_x9wtq": 211.72,
+          "field_1776403269929_lnqw5": 18,
+          "field_1776497305240_h5h5o": 1667
+        },
+        "submittedAt": "2026-04-18T07:30:14.591Z"
+      },
+      {
+        "id": "b35e411e-80dd-4822-8b6b-ee3f1990b03c",
+        "data": {
+          "field_1776402755801_ykg9t": "2026-04-18",
+          "field_1776398007850_mwqn4": "张三",
+          "field_1776398075198_dy54y": "医院1-1",
+          "field_1776398210377_aczvi": "",
+          "field_1776402677954_fphoe": "",
+          "field_1776495514930_o24il": 1000,
+          "field_1776403097731_qzm1x": 100,
+          "field_1776496813707_twgcv": 10,
+          "field_1776403138420_ykdud": 23,
+          "field_1776403148640_payag": 23,
+          "field_1776403162292_oal3s": 100,
+          "field_1776404181248_x9wtq": 5.56,
+          "field_1776403269929_lnqw5": 18,
+          "field_1776497305240_h5h5o": 977
+        },
+        "submittedAt": "2026-04-18T07:34:58.833Z"
+      },
+      {
+        "id": "cc2bf9af-28a0-485e-97e1-32ce949fa64c",
+        "data": {
+          "field_1776402755801_ykg9t": "2026-04-18",
+          "field_1776398007850_mwqn4": "张三",
+          "field_1776398075198_dy54y": "医院1-1",
+          "field_1776398210377_aczvi": "",
+          "field_1776402677954_fphoe": "",
+          "field_1776495514930_o24il": 1000,
+          "field_1776403097731_qzm1x": 100,
+          "field_1776496813707_twgcv": 10,
+          "field_1776403138420_ykdud": 60,
+          "field_1776403148640_payag": 8,
+          "field_1776403162292_oal3s": 48,
+          "field_1776404181248_x9wtq": 2.67,
+          "field_1776403269929_lnqw5": 18,
+          "field_1776497305240_h5h5o": 992
+        },
+        "submittedAt": "2026-04-18T12:14:06.496Z"
+      },
+      {
+        "id": "9fff88e3-fae3-491d-b4a4-2af6ff211c07",
+        "data": {
+          "field_1776402755801_ykg9t": "2026-04-21",
+          "field_1776398007850_mwqn4": "张三",
+          "field_1776398075198_dy54y": "医院1-2",
+          "field_1776398210377_aczvi": "",
+          "field_1776402677954_fphoe": "",
+          "field_1776495514930_o24il": 2000,
+          "field_1776403097731_qzm1x": 200,
+          "field_1776496813707_twgcv": 20,
+          "field_1776403138420_ykdud": 150,
+          "field_1776403148640_payag": 250,
+          "field_1776403162292_oal3s": 300,
+          "field_1776404181248_x9wtq": 14.29,
+          "field_1776403269929_lnqw5": 21,
+          "field_1776497305240_h5h5o": 1750
+        },
+        "submittedAt": "2026-04-21T09:38:43.924Z"
+      },
+      {
+        "id": "3484672f-b72a-44fc-ab63-de4ff0d7fc9c",
+        "data": {
+          "field_1776402755801_ykg9t": "2026-04-21",
+          "field_1776398007850_mwqn4": "张三",
+          "field_1776398075198_dy54y": "医院1-1",
+          "field_1776398210377_aczvi": "",
+          "field_1776402677954_fphoe": "",
+          "field_1776495514930_o24il": 1000,
+          "field_1776403097731_qzm1x": 100,
+          "field_1776496813707_twgcv": 10,
+          "field_1776403138420_ykdud": 200,
+          "field_1776403148640_payag": 400,
+          "field_1776403162292_oal3s": 300,
+          "field_1776404181248_x9wtq": 14.29,
+          "field_1776403269929_lnqw5": 21,
+          "field_1776497305240_h5h5o": 600
+        },
+        "submittedAt": "2026-04-21T09:39:08.009Z"
+      },
+      {
+        "id": "6f92d479-1129-4d19-8f42-4c49be97c29a",
+        "data": {
+          "field_1776402755801_ykg9t": "2026-04-23",
+          "field_1776398007850_mwqn4": "张三",
+          "field_1776398075198_dy54y": "医院1-3",
+          "field_1776398210377_aczvi": "",
+          "field_1776402677954_fphoe": "",
+          "field_1776495514930_o24il": 3000,
+          "field_1776403097731_qzm1x": 300,
+          "field_1776496813707_twgcv": 30,
+          "field_1776403138420_ykdud": 200,
+          "field_1776403148640_payag": 20,
+          "field_1776403162292_oal3s": 120,
+          "field_1776404181248_x9wtq": 5.22,
+          "field_1776403269929_lnqw5": 23,
+          "field_1776497305240_h5h5o": 2980
+        },
+        "submittedAt": "2026-04-23T08:10:35.712Z"
+      },
+      {
+        "id": "0ca64c8c-f88d-4e5e-bf14-80fa4fa7615b",
+        "data": {
+          "field_1776402755801_ykg9t": "2026-04-23",
+          "field_1776398007850_mwqn4": "王五",
+          "field_1776398075198_dy54y": "",
+          "field_1776398210377_aczvi": "",
+          "field_1776402677954_fphoe": "医院3-2",
+          "field_1776495514930_o24il": 8000,
+          "field_1776403097731_qzm1x": 800,
+          "field_1776496813707_twgcv": 80,
+          "field_1776403138420_ykdud": 11,
+          "field_1776403148640_payag": 22,
+          "field_1776403162292_oal3s": 811,
+          "field_1776404181248_x9wtq": 35.26,
+          "field_1776403269929_lnqw5": 23,
+          "field_1776497305240_h5h5o": 7978
+        },
+        "submittedAt": "2026-04-23T09:05:37.120Z"
+      },
+      {
+        "id": "7906491f-2e4f-44b1-8338-f504f32c765d",
+        "data": {
+          "field_1776402755801_ykg9t": "2026-04-23",
+          "field_1776398007850_mwqn4": "张三",
+          "field_1776398075198_dy54y": "医院1-1",
+          "field_1776398210377_aczvi": "",
+          "field_1776402677954_fphoe": "",
+          "field_1776495514930_o24il": 1000,
+          "field_1776403097731_qzm1x": 100,
+          "field_1776496813707_twgcv": 10,
+          "field_1776403138420_ykdud": 23,
+          "field_1776403148640_payag": 4,
+          "field_1776403162292_oal3s": 81,
+          "field_1776404181248_x9wtq": 3.52,
+          "field_1776403269929_lnqw5": 23,
+          "field_1776497305240_h5h5o": 996
+        },
+        "submittedAt": "2026-04-23T09:34:54.418Z"
+      },
+      {
+        "id": "449f9648-b1f4-4100-b18f-dfe9b45c03a4",
+        "data": {
+          "field_1776402755801_ykg9t": "2026-04-23",
+          "field_1776398007850_mwqn4": "李四",
+          "field_1776398075198_dy54y": "",
+          "field_1776398210377_aczvi": "医院2-3",
+          "field_1776402677954_fphoe": "",
+          "field_1776495514930_o24il": 6000,
+          "field_1776403097731_qzm1x": 600,
+          "field_1776496813707_twgcv": 60,
+          "field_1776403138420_ykdud": 44,
+          "field_1776403148640_payag": 44,
+          "field_1776403162292_oal3s": 600,
+          "field_1776404181248_x9wtq": 26.09,
+          "field_1776403269929_lnqw5": 23,
+          "field_1776497305240_h5h5o": 5956
+        },
+        "submittedAt": "2026-04-23T09:35:20.858Z"
+      },
+      {
+        "id": "d4b02e42-c303-48be-8a4a-1f792e0d5286",
+        "data": {
+          "field_1776402755801_ykg9t": "2026-04-23",
+          "field_1776398007850_mwqn4": "张三",
+          "field_1776398075198_dy54y": "医院1-2",
+          "field_1776398210377_aczvi": "",
+          "field_1776402677954_fphoe": "",
+          "field_1776495514930_o24il": 2000,
+          "field_1776403097731_qzm1x": 200,
+          "field_1776496813707_twgcv": 20,
+          "field_1776403138420_ykdud": 200,
+          "field_1776403148640_payag": 40,
+          "field_1776403162292_oal3s": 40,
+          "field_1776404181248_x9wtq": 1.74,
+          "field_1776403269929_lnqw5": 23,
+          "field_1776497305240_h5h5o": 1960
+        },
+        "submittedAt": "2026-04-23T09:52:06.623Z"
+      },
+      {
+        "id": "619448d7-9e8d-4c23-9c40-3452ee2aa6a8",
+        "data": {
+          "field_1776402755801_ykg9t": "2026-04-23",
+          "field_1776398007850_mwqn4": "张三",
+          "field_1776398075198_dy54y": "医院1-1",
+          "field_1776398210377_aczvi": "",
+          "field_1776402677954_fphoe": "",
+          "field_1776495514930_o24il": 1000,
+          "field_1776403097731_qzm1x": 100,
+          "field_1776496813707_twgcv": 10,
+          "field_1776403138420_ykdud": 100,
+          "field_1776403148640_payag": 680,
+          "field_1776403162292_oal3s": 680,
+          "field_1776404181248_x9wtq": 29.57,
+          "field_1776403269929_lnqw5": 23,
+          "field_1776497305240_h5h5o": 320
+        },
+        "submittedAt": "2026-04-23T11:26:06.148Z"
+      },
+      {
+        "id": "cef9ae68-2af1-46ff-984a-fedddfc85509",
+        "data": {
+          "field_1776402755801_ykg9t": "2026-04-30",
+          "field_1776398007850_mwqn4": "张三",
+          "field_1776398075198_dy54y": "医院1-2",
+          "field_1776398210377_aczvi": "",
+          "field_1776402677954_fphoe": "",
+          "field_1776495514930_o24il": 2000,
+          "field_1776403097731_qzm1x": 200,
+          "field_1776496813707_twgcv": 20,
+          "field_1776403138420_ykdud": 200,
+          "field_1776403148640_payag": 20,
+          "field_1776403162292_oal3s": 20,
+          "field_1776404181248_x9wtq": 0.67,
+          "field_1776403269929_lnqw5": 30,
+          "field_1776497305240_h5h5o": 1980
+        },
+        "submittedAt": "2026-04-30T14:07:59.093Z"
+      },
+      {
+        "id": "9b79eb0e-96e9-45cf-9663-0916bd0725a8",
+        "data": {
+          "field_1776402755801_ykg9t": "2026-04-30",
+          "field_1776398007850_mwqn4": "张三",
+          "field_1776398075198_dy54y": "医院1-2",
+          "field_1776398210377_aczvi": "",
+          "field_1776402677954_fphoe": "",
+          "field_1776495514930_o24il": 2000,
+          "field_1776403097731_qzm1x": 200,
+          "field_1776496813707_twgcv": 20,
+          "field_1776403138420_ykdud": 200,
+          "field_1776403148640_payag": 28,
+          "field_1776403162292_oal3s": 28,
+          "field_1776404181248_x9wtq": 0.93,
+          "field_1776403269929_lnqw5": 30,
+          "field_1776497305240_h5h5o": 1972
+        },
+        "submittedAt": "2026-04-30T14:08:51.469Z"
+      }
+    ]
+  }
+}

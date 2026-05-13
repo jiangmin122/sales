@@ -1,0 +1,9 @@
+tunnel: a1a6853d-f3b3-4072-bcf4-547a1a7df825
+credentials-file: ./a1a6853d-f3b3-4072-bcf4-547a1a7df825.json
+
+ingress:
+  - hostname: loverou.store
+    service: http://127.0.0.1:3000
+  - hostname: home.loverou.store
+    service: http://127.0.0.1:3000
+  - service: http_status:404

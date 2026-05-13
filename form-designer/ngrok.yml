@@ -1,0 +1,10 @@
+version: "2"
+authtoken: 替换为你的token
+
+tunnels:
+  frontend:
+    proto: http
+    addr: 3000
+  backend:
+    proto: http
+    addr: 4000
